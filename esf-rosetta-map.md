@@ -1,6 +1,8 @@
 # The ESF Rosetta Stone Map: An Interdisciplinary Evidence Architecture for the Evolutionary Stress Framework
 
 > Unreleased proposed correction, 2026-10-31. Version/DOI below identify the archived baseline. Jablonka annotation remains flagged pending author review.
+>
+> Unreleased proposed addition, 2026-12-01. Bloom et al. (2026) enters E4 as a new source with a first-pass annotation and four proposed links; the author accepted the placement and claim assignments, and the links stay proposed and uncounted. Its companion preprint is listed under intake candidates, not as a source. Working totals: 58 sources, 179 proposed links. Archived v2.0.0: 57 sources, 175 proposed links.
 
 Version 2.0.0 · released 2026-10-26 · correction and canon alignment · Lori Hogenkamp, Center for Adaptive Stress · CC BY 4.0 · version DOI 10.5281/zenodo.23738421 · concept DOI 10.5281/zenodo.23422796
 
@@ -19,7 +21,7 @@ Only claim_links with review_status 'approved' count toward a Public Claim's sou
 - **E1 Foundational Regulation Theory** -- How do organisms regulate themselves across uncertainty, time, and changing environments? (9 sources; Allostasis, Predictive processing / active inference, Interoception, Energy allocation, Complex adaptive systems)
 - **E2 Biological Mechanisms of Stress Adaptation** -- Through what mechanisms does stress reorganize the organism? (14 sources; Mitochondria & cellular energetics, HPA-axis / neuroendocrine, Immune regulation, Oxidative stress / redox, Gut-brain signaling, Autonomic regulation)
 - **E3 Developmental Calibration & Plasticity** -- How do early conditions shape later regulatory style, sensitivity, and vulnerability? (5 sources; Developmental plasticity, Differential susceptibility, Adaptive calibration, Prenatal & early-life stress, Epigenetics & transgenerational effects)
-- **E4 Emergence, Complexity & Network Medicine** -- How do complex organism-environment networks generate stable or unstable patterns? (11 sources; Network medicine, Complex adaptive systems, Self-organization, Attractor dynamics, Multimorbidity as network disturbance)
+- **E4 Emergence, Complexity & Network Medicine** -- How do complex organism-environment networks generate stable or unstable patterns? (12 sources; Network medicine, Complex adaptive systems, Self-organization, Attractor dynamics, Multimorbidity as network disturbance)
 - **E5 Neurodiversity, Disability & Human Variation** -- How do we interpret variation without collapsing back into deficit models? (10 sources; Neurodiversity paradigm, Social & relational disability models, Double empathy, Monotropism, Identity, masking, burnout, Human variation & specialization)
 - **E6 Evolution, Ecology & Population-Level Diversity** -- Why would variation in stress responsivity persist or matter at the population level? (8 sources; Evolution under environmental stress, Developmental systems theory, Niche construction, Social-ecological systems, Cooperative cognition, Functional & response diversity)
 
@@ -53,7 +55,7 @@ Health patterns can arise through interacting limits on prediction, energy alloc
 
 **Boundary:** This is not a claim that all illness is regulatory or that specific disease mechanisms can be ignored.
 
-**Links:** 0 approved · 19 proposed (6 supports, 12 background, 1 develops)
+**Links:** 0 approved · 20 proposed (6 supports, 13 background, 1 develops)
 
 - [supports, proposed] Barabasi, Gulbahce & Loscalzo (2011) -- disease as perturbation of interacting networks; multimorbidity as connected disturbance
 - [supports, proposed] Borsboom (2017) -- mental disorders as sustained symptom networks rather than latent entities
@@ -61,6 +63,7 @@ Health patterns can arise through interacting limits on prediction, energy alloc
 - [supports, proposed] Mahony & O'Ryan (2022) -- health burden arising from regulation under chronic constraint
 - [supports, proposed] Naviaux (2023) -- healing and disease as staged metabolic transitions rather than return to a prior normal
 - [supports, proposed] Sturmberg et al. (2019) -- health and disease as emergent states of interacting networks
+- [background, proposed] Bloom et al. (2026) -- co-occurring craniospinal, autonomic and inflammatory conditions in hEDS/HSD argued to be an interconnected pattern rather than unrelated comorbidities
 - [background, proposed] Frye et al. (2024) -- regression -- regulation under constraint in a developmental transition
 - [background, proposed] Kauffman (1993) -- self-organisation as a source of biological order (foundational theory)
 - [background, proposed] Kleckner et al. (2017) -- regulation as a systems phenomenon
@@ -185,8 +188,9 @@ Diagnostic categories track recurring outward patterns. Similar profiles can ari
 
 **Boundary:** Diagnosis remains clinically useful; the claim is that it is not a complete causal reconstruction.
 
-**Links:** 0 approved · 16 proposed (8 supports, 6 background, 2 develops)
+**Links:** 0 approved · 17 proposed (9 supports, 6 background, 2 develops)
 
+- [supports, proposed] Bloom et al. (2026) -- heterogeneity of expression only: an hEDS/HSD diagnosis is compatible with a distinct neuro-predominant profile, and the authors keep the clinical phenotype separate from biologically defined endotypes
 - [supports, proposed] Borsboom (2017) -- diagnostic categories can obscure distributed causal structure
 - [supports, proposed] DuBois et al. (2016) -- heterogeneity of expression only: a diagnosis is compatible with variation in interoceptive awareness, accuracy and interpretation
 - [supports, proposed] Frye et al. (2024) -- biomarker meta-analysis -- heterogeneity of expression only: a diagnosis is compatible with variation in mitochondrial biomarkers
@@ -306,7 +310,7 @@ Before asking how much capacity someone has, ask: capacity for what, under which
 
 **Published anchors (named, not counted):** Regulatory Bandwidth: A Theoretical Integration of Present Multisystem Stress-Regulatory Capacity (doi 10.1016/j.psyneuen.2026.107955); Regulatory Capacity Is Not a Scalar: Metrics, Perturbations, and Viability in Network Physiology (doi 10.3389/fnetp.2026.1961712)
 
-**Links:** 0 approved · 14 proposed (3 supports, 3 refines, 5 background, 3 develops)
+**Links:** 0 approved · 15 proposed (3 supports, 3 refines, 6 background, 3 develops)
 
 - [supports, proposed] Raymaker et al. (2020) -- time and context: burnout defined over long timescales of demand
 - [supports, proposed] Scheeren et al. (2025) -- time and context: repeated self-reports show context-dependent masking and a concurrent masking-stress association
@@ -314,6 +318,7 @@ Before asking how much capacity someone has, ask: capacity for what, under which
 - [refines, proposed] Garfinkel et al. (2016) -- a measurement example distinguishing interoceptive dimensions rather than treating one task as the construct
 - [refines, proposed] Itoi et al. (2024) -- no significant association between subjective interoceptive difficulty and heartbeat-counting accuracy in this sample; the measures address different aspects
 - [refines, proposed] Nijhof et al. (2025) -- an outcome- and population-specific index-comparison example (COVID-19 mortality among hospitalised autistic adults); not a test of generic regulatory capacity
+- [background, proposed] Bloom et al. (2026) -- assessment under positional or physiological challenge where static supine imaging is unrevealing
 - [background, proposed] Bobba-Alves et al. (2022) -- energetic costs as physiological context for investigating regulatory capacity; the paper does not operationalise or validate Regulatory Bandwidth
 - [background, proposed] DuBois et al. (2016) -- measurement frameworks matter; different dimensions diverge
 - [background, proposed] Ellis et al. (2022) -- standard performance metrics miss context-specific competence
@@ -331,13 +336,14 @@ Specialties provide essential mechanistic depth. ESF argues for a shared regulat
 
 **Boundary:** Integration should supplement rather than replace specialty expertise, diagnosis or causal investigation.
 
-**Links:** 0 approved · 15 proposed (5 supports, 7 background, 3 develops)
+**Links:** 0 approved · 16 proposed (5 supports, 8 background, 3 develops)
 
 - [supports, proposed] Barabasi, Gulbahce & Loscalzo (2011) -- network medicine as cross-system explanatory infrastructure
 - [supports, proposed] Borsboom (2017) -- component of integration: network accounts; does not address the person-over-time or architecture requirements
 - [supports, proposed] Dwyer (2022) -- methodological: research design should include neurodivergent perspectives and study people and contexts
 - [supports, proposed] Pellicano & den Houting (2022) -- autism science needs changed methods, priorities and interpretations
 - [supports, proposed] Sturmberg et al. (2019) -- need for cross-system, network-level explanatory infrastructure in medicine
+- [background, proposed] Bloom et al. (2026) -- costs of evaluating a multisystem presentation one diagnosis at a time; call for shared phenotyping, registries and mechanism-informed study
 - [background, proposed] Botha et al. (2024) -- accountability of scientific reframing to lived-experience traditions
 - [background, proposed] Levin (1998) -- scale dependence and heterogeneity as modelling requirements
 - [background, proposed] Miot et al. (2023) -- subgrouping as a methodological need
@@ -1288,6 +1294,26 @@ Evidence type: foundational theory · Tags: NET, EVO
 
 **v1.0 topics (history):** C07 (history (reassessed as proposed claim links)); C11 (history (v1.0 support reading retired))
 
+#### Bloom et al. (2026)  *(proposed addition 2026-12-01; first-pass annotation)*
+
+Bloom, Allison R., Ilene S. Ruhoy, Randall A. Dass, Amanda Lerner, Paolo A. Bolognese, and Petra M. Klinge. 2026. Defining Neuro-EDS: A Neuro-Predominant Phenotype in hEDS/HSD and Related Heritable Connective Tissue Disorders. Frontiers in Neurology 17: 1958632.  
+DOI: https://doi.org/10.3389/fneur.2026.1958632  
+Evidence type: conceptual model · Tags: NET, CLIN, METH
+
+**What it argues.** A position paper (article type: Hypothesis and Theory) that presents no new data. It proposes Neuro-EDS as a clinically recognizable, neuro-predominant phenotype within hypermobile Ehlers-Danlos syndrome (hEDS), hypermobility spectrum disorders (HSD) and related heritable connective tissue disorders: a subgroup whose neurological and multisystem burden is out of proportion to joint hypermobility alone. Taking network medicine as its conceptual model, it argues that craniospinal, autonomic, neurovascular, inflammatory and neuropathic conditions usually evaluated as separate diagnoses recur together and are better read as interconnected expressions of a disease process rooted in connective tissue biology. It organizes the phenotype into two overlapping domains (Cranial and Spinal; Neuro-Autonomic-Inflammatory), argues that static supine imaging can miss position- and load-dependent pathology, and treats the clinical phenotype as a step toward biologically defined endotypes. In its section on cerebrospinal fluid pressure disorders (pp. 6-7) it treats raised and low intracranial pressure as two possible faces of one disturbed pressure-regulating system, lying on a continuum and not as separate diseases, and it cites the rebound to high pressure that can follow successful treatment of a spinal fluid leak. The authors present the proposal as a complement to existing diagnostic frameworks rather than a new disease entity, and they offer no diagnostic criteria.
+
+**Why it matters for ESF.** A recent clinical example, from outside neurodevelopment, of moving from a list of comorbidities to an interacting pattern, argued by clinicians who name network medicine (Barabasi et al. 2011, in this map) as their model. It separates a clinically defined phenotype from biologically defined endotypes, which parallels the ESF distinction between an expressed profile and what produces it, and it argues for assessment under positional or physiological challenge where static tests look normal. Its pressure discussion is a compact clinical illustration of opposing expressed states within one shared regulatory system: the same system can present as pressure too high or too low, and one state can follow the other after treatment. That is an illustration of state within a shared system, not evidence of architectural heterogeneity. The differences matter. The authors root the pattern in a shared substrate (connective tissue biology and its downstream effects) and propose interactions among mechanisms without testing them. That is a common-cause reading with hypothesized interactions, not evidence of coupling among regulatory systems. The paper does not discuss stress, allostasis, autism or neurodivergence; any link to neurodevelopmental variation is ESF's inference and needs its own sources.
+
+**What the annotation takes it to support.** In hEDS/HSD, craniospinal, autonomic and inflammatory conditions are argued to recur together as a pattern rather than as unrelated comorbidities (an argument from cited cohorts, surveys and clinical series, not a new test) · A broad diagnosis can contain a clinically distinct subgroup, and a clinical phenotype describes expression before mechanism is known · Evaluating a multisystem presentation one diagnosis at a time has costs the authors name: diagnostic delay, fragmented care and misattribution to functional or psychiatric disorders · Some clinically important findings appear only under positional or physiological challenge, so a normal static test does not close the question · Seemingly opposite clinical states (raised and low intracranial pressure) are presented as possible expressions of one disturbed pressure-regulating system, with rebound high pressure after leak treatment cited in support (the authors' reading of cited literature, not a test)
+
+**Limits.** Position paper with no new data; the phenotype is proposed, not validated, and its population prevalence is unknown, as the authors state. Support leans on tertiary referral cohorts, registry and survey data, and clinical series that include the authors' own, so referral and ascertainment effects are likely. The main quantitative support for a distinct subgroup is one cross-sectional registry cluster analysis (Petrucci et al. 2024): 246 of 2,149 people with hEDS, about 11 percent, fell in a cluster marked by spinal and neurologic involvement. A cluster in one data set is not a validated phenotype, and a high-burden cluster does not show a different organization rather than greater severity. The authors note that the relationship among hEDS/HSD, mast cell activation and POTS is not established. The pressure reading is the authors' interpretation of cited reviews, framework proposals and a consensus guideline, with no within-person data in this paper, and the same section gives the two conditions partly different proposed mechanisms (reduced compliance and venous outflow for high pressure; dural fragility and leaks for low pressure). This card takes no position on the diagnosis or surgical management of the component conditions. Not a source on stress regulation, neurodevelopment or regulatory architecture.
+
+**What this makes possible.** A worked clinical illustration for the co-occurrence material in the Clustering review (its connective tissue, autonomic and pain cluster), to be paired with autism and hypermobility sources before any neurodevelopmental use. A contrast case for teaching: shared-substrate explanation versus coupling, and severity cluster versus different organization. The pressure example shows, for teaching, why opposite presentations do not by themselves indicate a different organization. The authors' companion paper on mechanisms and endotypes is a preprint and is recorded as an intake candidate, not a source; watch for its peer-reviewed version and for independent validation of the phenotype.
+
+*Audit note:* First-pass annotation (1 Dec 2026) written from the full text of the version of record. On 1 Dec 2026 the author accepted the placement and the four claim assignments and asked for the cerebrospinal fluid pressure discussion (pp. 6-7) to be captured; the text as amended awaits her read. Links stay proposed and are not counted. Unreleased addition, not part of archived v2.0.0. The cluster figure in Limits was checked against Petrucci et al. 2024. See reviews/bloom-2026.md.
+
+**Typed links (all proposed, none approved):** background PC2 -- co-occurring craniospinal, autonomic and inflammatory conditions in hEDS/HSD argued to be an interconnected pattern rather than unrelated comorbidities; supports PC8 -- heterogeneity of expression only: an hEDS/HSD diagnosis is compatible with a distinct neuro-predominant profile, and the authors keep the clinical phenotype separate from biologically defined endotypes; background PC13 -- assessment under positional or physiological challenge where static supine imaging is unrevealing; background PC14 -- costs of evaluating a multisystem presentation one diagnosis at a time; call for shared phenotyping, registries and mechanism-informed study
+
 #### Hogenkamp (2026b) -- Not a Scalar  *(ESF publication card)*
 
 Hogenkamp, Lori. 2026. Regulatory Capacity Is Not a Scalar: Metrics, Perturbations, and Viability in Network Physiology. Frontiers in Network Physiology 6: 1961712.  
@@ -1733,6 +1759,7 @@ Evidence type: conceptual model · Tags: EVO, NET, DEV, ND, METH
 
 - Jablonka, Eva, and Denis Noble. 2019. Systemic integration of different inheritance systems. Current Opinion in Systems Biology 13: 52-58. -- Connects multilevel inheritance with the developmental reconstruction of recurring traits through interacting networks and developmental landscapes. (candidate (review brief, 17 Oct 2026); Lineage and conceptual support for E6 / E3; not empirical evidence for human cooperative neurodiversity.)
 - Sagan [Margulis], Lynn. 1967. On the origin of mitosing cells. Journal of Theoretical Biology 14(3): 225-274. -- Symbiogenesis as the analogy for generative interaction: sustained interaction between different systems can generate new capacity. (candidate (review brief, 17 Oct 2026); An analogy for generative interaction, not a claim that human groups are endosymbiotic organisms, and not a citation for insurance through diversity (Constitution Article III).)
+- Bloom, Allison R., Petra M. Klinge, Ilene S. Ruhoy, et al. 2026. From Phenotype to Endotype in Neuro-EDS: A Framework for Mechanistic Investigation and Precision Care—How Can Neuro-EDS Be Biologically Characterized, Mechanistically Understood, Objectively Evaluated, and More Precisely Treated? Preprints.org, version 1, posted 24 Nov 2026 (67 authors; not peer reviewed). -- Companion to Bloom et al. (2026). States in mainstream clinical terms that a shared phenotype does not establish a common mechanism, that similar phenotypes may arise from different or interacting processes, and that mechanism claims need objective, graded verification. Unlike its companion it reviews the reported associations of joint hypermobility with autism, ADHD, anxiety and interoceptive differences, and it describes intracranial pressure as a dynamically coupled pressure-volume system. (candidate (intake review, 1 Dec 2026; reviews/bloom-2026-endotype-preprint.md); held until peer reviewed; Preprint, not peer reviewed; a concept paper that proposes a framework and presents no new data. Its endotypes are proposed, not identified. In version 1 the in-text citation numbers do not line up with the reference list, so cite the primary studies and not this paper for any autism, ADHD or anxiety association. A framing and method parallel for Public Claims 8 and 13 only; not evidence of architectural heterogeneity (Public Claim 7). Re-assess when a peer-reviewed version appears.)
 
 ## Errata (v1.0 to v2.0)
 

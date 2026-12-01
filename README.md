@@ -2,6 +2,8 @@
 
 > **Unreleased proposed correction (2026-10-31):** this review branch revises the Jablonka & Lamb card. Version 2.0.0 and its DOI below identify the archived baseline. See [the focused review](reviews/jablonka-2007.md) and [CHANGELOG.md](CHANGELOG.md). The card remains flagged; no relationship is approved.
 
+> **Unreleased proposed addition (2026-12-01):** Bloom et al. (2026), *Defining Neuro-EDS*, is proposed as a new source card in E4 with a first-pass annotation and four proposed links. The author accepted the placement and the claim assignments; the links stay proposed and are not counted. Its companion preprint is recorded as an intake candidate, not a source. The working map therefore shows 58 sources and 179 proposed links; archived v2.0.0 has 57 sources and 175 proposed links. See [the intake review](reviews/bloom-2026.md), [the candidate assessment](reviews/bloom-2026-endotype-preprint.md) and [CHANGELOG.md](CHANGELOG.md).
+
 **An interdisciplinary evidence architecture for the Evolutionary Stress Framework (ESF)**
 Lori Hogenkamp · Center for Adaptive Stress · Version 2.0.0 · 2026-10-26 · CC BY 4.0
 Live map: https://lorihogenkamp-ops.github.io/esf-rosetta-map/ · Zenodo: https://doi.org/10.5281/zenodo.23738421 (this version) · https://doi.org/10.5281/zenodo.23422796 (all versions)
@@ -16,7 +18,7 @@ Since v2.0 the map's claims are the **14 Public Claims** of *The Evolutionary St
 
 ## Browse the map
 
-- **Sources** -- browse 57 sources by evidence domain, filter by tag, open the full annotation. 40 external sources are fully annotated, 9 are stubs queued for annotation, and 7 are ESF publication cards.
+- **Sources** -- browse 58 sources by evidence domain, filter by tag, open the full annotation. 40 external sources are fully annotated, 9 are stubs queued for annotation, and 7 are ESF publication cards. One further external source, Bloom et al. (2026), is an unreleased proposed addition with a first-pass annotation; archived v2.0.0 has 57 sources.
 - **Claims** -- the 14 Public Claims plus one supplementary proposition (cooperative neurodiversity). Each shows its typed source links grouped by relation.
 - **Version history & corrections** -- available from the sidebar and About panel. This contains the release summary, correction record and **Earlier topics (v1.0)**: the 14 March 2026 map claims, kept as navigation and history. Two are retired as wording (c02, c11); five have wording superseded by the published canon. Each topic points to the Public Claims it was reassessed against and lists the sources that carried it in v1.0.
 

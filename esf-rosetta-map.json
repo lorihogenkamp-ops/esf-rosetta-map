@@ -57,11 +57,11 @@
   "link_review": {
    "status": "in progress",
    "approved": 0,
-   "proposed": 175,
+   "proposed": 179,
    "rejected": 0,
    "proposed_by_relation": {
-    "supports": 85,
-    "background": 66,
+    "supports": 86,
+    "background": 69,
     "refines": 5,
     "constrains": 1,
     "develops": 18
@@ -82,7 +82,18 @@
    "status": "unreleased proposed correction",
    "date": "2026-10-31",
    "baseline_version": "2.0.0",
-   "note": "Version and DOI fields describe the archived baseline, not a new deposit. See reviews/jablonka-2007.md."
+   "note": "Version and DOI fields describe the archived baseline, not a new deposit. See reviews/jablonka-2007.md.",
+   "additions": [
+    {
+     "date": "2026-12-01",
+     "date_label": "1 December 2026",
+     "source": "bloom-2026",
+     "citation": "Bloom et al. (2026)",
+     "status": "unreleased proposed addition",
+     "note": "First-pass annotation and four proposed links. The author accepted the placement and the claim assignments on 1 December 2026; the links remain proposed and are not counted. Its companion preprint is recorded as an intake candidate only. Not part of archived v2.0.0, which has 57 sources and 175 proposed links.",
+     "review": "reviews/bloom-2026.md"
+    }
+   ]
   }
  },
  "evidence_domains": [
@@ -3598,6 +3609,89 @@
    "modules": []
   },
   {
+   "id": "bloom-2026",
+   "layer": 4,
+   "annotated": true,
+   "citation": "Bloom et al. (2026)",
+   "full": "Bloom, Allison R., Ilene S. Ruhoy, Randall A. Dass, Amanda Lerner, Paolo A. Bolognese, and Petra M. Klinge. 2026. Defining Neuro-EDS: A Neuro-Predominant Phenotype in hEDS/HSD and Related Heritable Connective Tissue Disorders. Frontiers in Neurology 17: 1958632.",
+   "doi": "10.3389/fneur.2026.1958632",
+   "tags": [
+    "NET",
+    "CLIN",
+    "METH"
+   ],
+   "argues": "A position paper (article type: Hypothesis and Theory) that presents no new data. It proposes Neuro-EDS as a clinically recognizable, neuro-predominant phenotype within hypermobile Ehlers-Danlos syndrome (hEDS), hypermobility spectrum disorders (HSD) and related heritable connective tissue disorders: a subgroup whose neurological and multisystem burden is out of proportion to joint hypermobility alone. Taking network medicine as its conceptual model, it argues that craniospinal, autonomic, neurovascular, inflammatory and neuropathic conditions usually evaluated as separate diagnoses recur together and are better read as interconnected expressions of a disease process rooted in connective tissue biology. It organizes the phenotype into two overlapping domains (Cranial and Spinal; Neuro-Autonomic-Inflammatory), argues that static supine imaging can miss position- and load-dependent pathology, and treats the clinical phenotype as a step toward biologically defined endotypes. In its section on cerebrospinal fluid pressure disorders (pp. 6-7) it treats raised and low intracranial pressure as two possible faces of one disturbed pressure-regulating system, lying on a continuum and not as separate diseases, and it cites the rebound to high pressure that can follow successful treatment of a spinal fluid leak. The authors present the proposal as a complement to existing diagnostic frameworks rather than a new disease entity, and they offer no diagnostic criteria.",
+   "esf": "A recent clinical example, from outside neurodevelopment, of moving from a list of comorbidities to an interacting pattern, argued by clinicians who name network medicine (Barabasi et al. 2011, in this map) as their model. It separates a clinically defined phenotype from biologically defined endotypes, which parallels the ESF distinction between an expressed profile and what produces it, and it argues for assessment under positional or physiological challenge where static tests look normal. Its pressure discussion is a compact clinical illustration of opposing expressed states within one shared regulatory system: the same system can present as pressure too high or too low, and one state can follow the other after treatment. That is an illustration of state within a shared system, not evidence of architectural heterogeneity. The differences matter. The authors root the pattern in a shared substrate (connective tissue biology and its downstream effects) and propose interactions among mechanisms without testing them. That is a common-cause reading with hypothesized interactions, not evidence of coupling among regulatory systems. The paper does not discuss stress, allostasis, autism or neurodivergence; any link to neurodevelopmental variation is ESF's inference and needs its own sources.",
+   "supports": [
+    "In hEDS/HSD, craniospinal, autonomic and inflammatory conditions are argued to recur together as a pattern rather than as unrelated comorbidities (an argument from cited cohorts, surveys and clinical series, not a new test)",
+    "A broad diagnosis can contain a clinically distinct subgroup, and a clinical phenotype describes expression before mechanism is known",
+    "Evaluating a multisystem presentation one diagnosis at a time has costs the authors name: diagnostic delay, fragmented care and misattribution to functional or psychiatric disorders",
+    "Some clinically important findings appear only under positional or physiological challenge, so a normal static test does not close the question",
+    "Seemingly opposite clinical states (raised and low intracranial pressure) are presented as possible expressions of one disturbed pressure-regulating system, with rebound high pressure after leak treatment cited in support (the authors' reading of cited literature, not a test)"
+   ],
+   "limits": "Position paper with no new data; the phenotype is proposed, not validated, and its population prevalence is unknown, as the authors state. Support leans on tertiary referral cohorts, registry and survey data, and clinical series that include the authors' own, so referral and ascertainment effects are likely. The main quantitative support for a distinct subgroup is one cross-sectional registry cluster analysis (Petrucci et al. 2024): 246 of 2,149 people with hEDS, about 11 percent, fell in a cluster marked by spinal and neurologic involvement. A cluster in one data set is not a validated phenotype, and a high-burden cluster does not show a different organization rather than greater severity. The authors note that the relationship among hEDS/HSD, mast cell activation and POTS is not established. The pressure reading is the authors' interpretation of cited reviews, framework proposals and a consensus guideline, with no within-person data in this paper, and the same section gives the two conditions partly different proposed mechanisms (reduced compliance and venous outflow for high pressure; dural fragility and leaks for low pressure). This card takes no position on the diagnosis or surgical management of the component conditions. Not a source on stress regulation, neurodevelopment or regulatory architecture.",
+   "next": "A worked clinical illustration for the co-occurrence material in the Clustering review (its connective tissue, autonomic and pain cluster), to be paired with autism and hypermobility sources before any neurodevelopmental use. A contrast case for teaching: shared-substrate explanation versus coupling, and severity cluster versus different organization. The pressure example shows, for teaching, why opposite presentations do not by themselves indicate a different organization. The authors' companion paper on mechanisms and endotypes is a preprint and is recorded as an intake candidate, not a source; watch for its peer-reviewed version and for independent validation of the phenotype.",
+   "aliases": [],
+   "related_versions": [
+    {
+     "kind": "preprint",
+     "doi": "10.20944/preprints202608.0567.v1",
+     "note": "Preprints.org, posted 10 Aug 2026, not peer reviewed; earlier version of the same paper"
+    }
+   ],
+   "evidence_type": "conceptual model",
+   "evidence_type_status": "draft",
+   "audit": {
+    "doi_identity": "confirmed",
+    "metadata": "match",
+    "metadata_note": "Title, authors, journal, volume, article number and year match the Crossref record (checked 1 Dec 2026) and the publisher's version of record.",
+    "annotation": "draft",
+    "annotation_note": "First-pass annotation (1 Dec 2026) written from the full text of the version of record. On 1 Dec 2026 the author accepted the placement and the four claim assignments and asked for the cerebrospinal fluid pressure discussion (pp. 6-7) to be captured; the text as amended awaits her read. Links stay proposed and are not counted. Unreleased addition, not part of archived v2.0.0. The cluster figure in Limits was checked against Petrucci et al. 2024. See reviews/bloom-2026.md.",
+    "links": "draft"
+   },
+   "legacy_links": [],
+   "claim_links": [
+    {
+     "claim": "pc02",
+     "relation": "background",
+     "scope": "co-occurring craniospinal, autonomic and inflammatory conditions in hEDS/HSD argued to be an interconnected pattern rather than unrelated comorbidities",
+     "rationale": "The authors root the pattern in a shared connective tissue substrate and propose, without testing, interactions among its downstream mechanisms. That is a pattern to explain, not evidence of regulation under constraint or of coupling among regulatory systems.",
+     "review_status": "proposed",
+     "author": "proposed at intake (1 Dec 2026); assignment accepted by the author the same day; status remains proposed and is not counted",
+     "source_location": "Network medicine as a conceptual model; Evidence supporting a distinct Neuro-EDS phenotype"
+    },
+    {
+     "claim": "pc08",
+     "relation": "supports",
+     "scope": "heterogeneity of expression only: an hEDS/HSD diagnosis is compatible with a distinct neuro-predominant profile, and the authors keep the clinical phenotype separate from biologically defined endotypes",
+     "rationale": "Supports the profile-versus-mechanism distinction by argument, in a connective tissue population. A position paper with no new data; it says nothing about regulatory architecture or neurodevelopmental conditions.",
+     "review_status": "proposed",
+     "author": "proposed at intake (1 Dec 2026); assignment accepted by the author the same day; status remains proposed and is not counted",
+     "source_location": "Introduction; Discussion"
+    },
+    {
+     "claim": "pc13",
+     "relation": "background",
+     "scope": "assessment under positional or physiological challenge where static supine imaging is unrevealing",
+     "rationale": "A parallel at the level of method only: the paper concerns structural and biomechanical findings that appear under load or provocation, not regulatory capacity or response-and-recovery profiles.",
+     "review_status": "proposed",
+     "author": "proposed at intake (1 Dec 2026); assignment accepted by the author the same day; status remains proposed and is not counted",
+     "source_location": "Evidence supporting a distinct Neuro-EDS phenotype"
+    },
+    {
+     "claim": "pc14",
+     "relation": "background",
+     "scope": "costs of evaluating a multisystem presentation one diagnosis at a time; call for shared phenotyping, registries and mechanism-informed study",
+     "rationale": "The authors' argument and recommendation within one disease area, not a tested effect.",
+     "review_status": "proposed",
+     "author": "proposed at intake (1 Dec 2026); assignment accepted by the author the same day; status remains proposed and is not counted",
+     "source_location": "Introduction; Discussion"
+    }
+   ],
+   "modules": [],
+   "card_status": "proposed-addition"
+  },
+  {
    "id": "chapman-2021",
    "layer": 5,
    "annotated": true,
@@ -5407,28 +5501,37 @@
    "scope_note": "An analogy for generative interaction, not a claim that human groups are endosymbiotic organisms, and not a citation for insurance through diversity (Constitution Article III).",
    "status": "candidate (review brief, 17 Oct 2026)",
    "domain": "E6"
+  },
+  {
+   "citation": "Bloom, Allison R., Petra M. Klinge, Ilene S. Ruhoy, et al. 2026. From Phenotype to Endotype in Neuro-EDS: A Framework for Mechanistic Investigation and Precision Care—How Can Neuro-EDS Be Biologically Characterized, Mechanistically Understood, Objectively Evaluated, and More Precisely Treated? Preprints.org, version 1, posted 24 Nov 2026 (67 authors; not peer reviewed).",
+   "doi": "10.20944/preprints202611.2421.v1",
+   "why": "Companion to Bloom et al. (2026). States in mainstream clinical terms that a shared phenotype does not establish a common mechanism, that similar phenotypes may arise from different or interacting processes, and that mechanism claims need objective, graded verification. Unlike its companion it reviews the reported associations of joint hypermobility with autism, ADHD, anxiety and interoceptive differences, and it describes intracranial pressure as a dynamically coupled pressure-volume system.",
+   "scope_note": "Preprint, not peer reviewed; a concept paper that proposes a framework and presents no new data. Its endotypes are proposed, not identified. In version 1 the in-text citation numbers do not line up with the reference list, so cite the primary studies and not this paper for any autism, ADHD or anxiety association. A framing and method parallel for Public Claims 8 and 13 only; not evidence of architectural heterogeneity (Public Claim 7). Re-assess when a peer-reviewed version appears.",
+   "status": "candidate (intake review, 1 Dec 2026; reviews/bloom-2026-endotype-preprint.md); held until peer reviewed",
+   "domain": "E4"
   }
  ],
  "validation": {
-  "run": "2026-10-26",
+  "run": "2026-12-01",
   "source_ids_unique": true,
   "dangling_references": [],
-  "sources_total": 57,
+  "sources_total": 58,
   "sources_v1": 50,
-  "sources_added": 7,
+  "sources_added": 8,
   "citations": {
    "total_v1": 50,
-   "metadata_match": 36,
+   "metadata_match": 37,
    "metadata_corrected": 14,
    "author_supplied": 7,
-   "crossref_checked": "2026-10-26"
+   "crossref_checked": "2026-10-26",
+   "crossref_checked_additions": "2026-12-01"
   },
   "annotations": {
    "not yet checked": 35,
    "revised": 5,
    "unannotated": 9,
    "flagged": 1,
-   "draft": 7
+   "draft": 8
   },
   "approved_claim_link_counts": {
    "pc01": 0,
@@ -5447,11 +5550,11 @@
    "pc14": 0
   },
   "claim_links_total_by_status": {
-   "proposed": 175
+   "proposed": 179
   },
   "claim_links_by_relation": {
-   "supports": 85,
-   "background": 66,
+   "supports": 86,
+   "background": 69,
    "refines": 5,
    "constrains": 1,
    "develops": 18
@@ -5463,7 +5566,7 @@
     "develops": 1
    },
    "pc02": {
-    "background": 12,
+    "background": 13,
     "supports": 6,
     "develops": 1
    },
@@ -5492,7 +5595,7 @@
     "develops": 1
    },
    "pc08": {
-    "supports": 8,
+    "supports": 9,
     "background": 6,
     "develops": 2
    },
@@ -5517,14 +5620,14 @@
     "develops": 1
    },
    "pc13": {
-    "background": 5,
+    "background": 6,
     "refines": 3,
     "supports": 3,
     "develops": 3
    },
    "pc14": {
     "supports": 5,
-    "background": 7,
+    "background": 8,
     "develops": 3
    },
    "sp-cooperative-neurodiversity": {
@@ -5542,7 +5645,8 @@
    "c11"
   ],
   "public_claim_text_source": "copied verbatim from the 14 Core Claims v1.0 (Field Guide record 10.5281/zenodo.21937705; Claims 4 and 13 as revised 17 Oct 2026)",
-  "note_on_counts": "All approved counts are zero by design in v2.0.0: no link has been approved yet. Any interface must show proposed links as proposed and count only approved links."
+  "note_on_counts": "All approved counts are zero by design in v2.0.0: no link has been approved yet. Any interface must show proposed links as proposed and count only approved links.",
+  "working_revision_note": "Counts describe the working data and include one unreleased proposed addition (bloom-2026, 2026-12-01: one source, four proposed links) and one new intake candidate, which is not a source and carries no links. Archived v2.0.0 counts: 57 sources, 175 proposed links."
  },
  "errata": {
   "for": "readers who downloaded or cited v1.0 (16 Oct 2026)",
