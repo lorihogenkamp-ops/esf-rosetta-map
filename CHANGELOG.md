@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — proposed source addition (Bloom et al. 2026) and intake candidate — 2026-12-01
+
+- Add `bloom-2026` to E4 (Emergence, Complexity & Network Medicine): Bloom, Ruhoy, Dass, Lerner, Bolognese & Klinge (2026), *Defining Neuro-EDS: a neuro-predominant phenotype in hEDS/HSD and related heritable connective tissue disorders*, Frontiers in Neurology 17: 1958632, doi 10.3389/fneur.2026.1958632. The citation matches the Crossref record (checked 2026-12-01); the Preprints.org version is recorded under `related_versions`.
+- First-pass annotation written from the version of record (`audit.annotation` = draft, `evidence_type_status` = draft, `card_status` = proposed-addition). Four typed links, all **proposed**: supports PC8 (heterogeneity of expression only); background PC2, PC13 and PC14. No link to PC7. The author accepted the placement and these assignments on 2026-12-01. Review status stays proposed, so nothing is approved and nothing is counted.
+- At the author's request the annotation captures the paper's cerebrospinal fluid pressure discussion (pp. 6-7): raised and low intracranial pressure as possible expressions of one disturbed pressure-regulating system. It is recorded as an illustration of opposing expressed states within a shared regulatory system and explicitly not as evidence of architectural heterogeneity. No typed link is attached to it.
+- Record the companion preprint as an **intake candidate**, not a source: Bloom, Klinge, Ruhoy, et al. (2026), *From Phenotype to Endotype in Neuro-EDS*, Preprints.org, doi 10.20944/preprints202611.2421.v1 (posted 2026-11-24; not peer reviewed). Verified against Crossref and the preprint PDF and held until peer reviewed. Assessment: [reviews/bloom-2026-endotype-preprint.md](reviews/bloom-2026-endotype-preprint.md).
+- Working totals: 58 sources and 179 proposed links (86 supports, 5 refines, 1 constrains, 69 background, 18 develops); three intake candidates. Archived v2.0.0 remains 57 sources and 175 proposed links. No existing source, claim, link, topic or erratum is edited.
+- JSON, embedded HTML data and the Markdown reading copy updated together; the `validation` block re-run on the working data. Interface: a 'first pass' badge and note for first-pass annotations on cards that are not ESF publications, and an 'Unreleased proposed addition' notice under Version history & corrections.
+- Intake rationale, checks and release controls: [reviews/bloom-2026.md](reviews/bloom-2026.md). v2.0.0 and its Zenodo DOI remain the archived baseline; tags, release assets and deposits are untouched. This is an unreleased proposal, not a replacement deposit.
+
 ## Publication-status correction -- 2026-11-03 (live map)
 
 - At the author's direction, *Beyond Parametric Variation* at *Biological Theory* is listed as **manuscript in process**. The manuscript is in revision; the earlier acceptance and in-press designations were incorrect.
